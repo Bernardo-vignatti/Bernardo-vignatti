@@ -1,11 +1,12 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0d1117,100:0e2a47&height=120&text=Bernardo%20Vignatti&fontSize=40&fontColor=e6edf3&fontAlign=50&fontAlignY=50" width="100%" />
+<img src="assets/logo.svg" width="120" alt="Vignatti logo" />
+
+# Bernardo Vignatti
 
 **Software Developer** &nbsp;|&nbsp; Embedded Systems &nbsp;|&nbsp; Automation &nbsp;|&nbsp; Game Modding
 
 <a href="mailto:bernardovignatti753@gmail.com"><img src="https://img.shields.io/badge/Email-0e2a47?style=flat-square&logo=gmail&logoColor=white" /></a>
-<a href="https://github.com/Bernardo-vignatti"><img src="https://img.shields.io/badge/GitHub-0e2a47?style=flat-square&logo=github&logoColor=white" /></a>
 <img src="https://img.shields.io/badge/Location-Brazil-0e2a47?style=flat-square" />
 
 </div>
@@ -16,7 +17,7 @@
 
 I build practical software that connects code to the real world, from ESP32-based
 telemetry rigs to real-time web dashboards and mods for games I play.
-I care about clear documentation, automated tests and tools that actually get used.
+I care about clear documentation, honest results and tools that actually get used.
 
 **Currently focused on:** backend development, system design and self-hosted infrastructure.
 
@@ -28,18 +29,36 @@ I care about clear documentation, automated tests and tools that actually get us
 <tr>
 <td width="50%" valign="top">
 
-**[TeleEmpuxo](https://github.com/Bernardo-vignatti/TeleEmpuxo-APP)**<br/>
-Real-time thrust telemetry for rocket motor testing. ESP32 + HX711 load cell,
-WebSocket streaming, desktop app and OBS overlays for live broadcasts.<br/>
-<sub>`ESP32` `Python` `WebSocket`</sub>
+**[LightField](https://github.com/Bernardo-vignatti/lightfield)** &nbsp;·&nbsp; [Live demo](https://bernardo-vignatti.github.io/lightfield/)<br/>
+360° HDRI capture on the iPhone, in the browser. HDR merge, spherical stitching and
+OpenEXR export for Blender, with zero dependencies.<br/>
+<sub>`JavaScript` `Computer Vision` `PWA`</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**[Hospital Status System](https://github.com/Bernardo-vignatti/Hospital-Status-System)**<br/>
-Public status page for critical hospital infrastructure. Changes are requested through
-GitHub Issues and reviewed in a pending queue by Actions and a Cloudflare Worker.<br/>
-<sub>`JavaScript` `GitHub Actions` `Cloudflare Workers`</sub>
+**[Tessera Piano](https://github.com/Bernardo-vignatti/TesseraPiano)**<br/>
+Windows app that turns MIDI files into expressive keyboard performances for Roblox
+pianos. Tests, CI, installer and signed updates.<br/>
+<sub>`Python` `Qt Quick` `GitHub Actions`</sub>
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[COM for IVAO](https://github.com/Bernardo-vignatti/ivao-com-radio)**<br/>
+Turns an iPhone into a radio panel for online flying in Microsoft Flight Simulator,
+with push-to-talk and a dead-man switch.<br/>
+<sub>`Python` `WebSocket` `SimConnect`</sub>
+
+</td>
+<td width="50%" valign="top">
+
+**[TeleEmpuxo](https://github.com/Bernardo-vignatti/TeleEmpuxo-APP)**<br/>
+Real-time thrust telemetry for rocket motor tests. ESP32, load cell, desktop app and
+OBS overlays for live streams.<br/>
+<sub>`ESP32` `Python` `WebSocket`</sub>
 
 </td>
 </tr>
@@ -47,17 +66,17 @@ GitHub Issues and reviewed in a pending queue by Actions and a Cloudflare Worker
 <td width="50%" valign="top">
 
 **[LBracing Ops](https://github.com/Bernardo-vignatti/lbracing-ops)**<br/>
-Real-time dispatch panel for a racing community. Race control raises Safety Car and
-Medical Car calls; on-duty staff see them instantly on mobile.<br/>
-<sub>`TypeScript` `Real-time` `SQL`</sub>
+Real-time dispatch panel for a racing community. Race control raises a call and
+on-duty staff see it instantly on their phones.<br/>
+<sub>`TypeScript` `Next.js` `Supabase`</sub>
 
 </td>
 <td width="50%" valign="top">
 
 **[CommNet Luna Bridge](https://github.com/Bernardo-vignatti/CommNetLunaBridge)**<br/>
-Kerbal Space Program mod that syncs CommNet Constellation across Luna Multiplayer
-sessions. Client and server plugins, data migrator and automated tests.<br/>
-<sub>`C#` `Harmony` `Mono`</sub>
+Experimental Kerbal Space Program mod that syncs CommNet Constellation across Luna
+Multiplayer sessions, with an authoritative server plugin.<br/>
+<sub>`C#` `Harmony` `.NET`</sub>
 
 </td>
 </tr>
@@ -65,17 +84,17 @@ sessions. Client and server plugins, data migrator and automated tests.<br/>
 <td width="50%" valign="top">
 
 **[Power Grid: Flashback Compat](https://github.com/Bernardo-vignatti/Power-Grid-Flashback-Compat)**<br/>
-Minecraft mod that makes Create: Power Grid compatible with Flashback replays,
-fixing a replay crash and recording wire and gauge state.<br/>
-<sub>`Java` `NeoForge 1.21.1`</sub>
+Minecraft mod that makes Create: Power Grid work with Flashback replays, fixing a
+crash and recording wire and gauge state.<br/>
+<sub>`Java` `NeoForge`</sub>
 
 </td>
 <td width="50%" valign="top">
 
-**[PDF to PPTX](https://github.com/Bernardo-vignatti/PDF_to_PTT)** &nbsp;·&nbsp; [Live demo](https://bernardo-vignatti.github.io/PDF_to_PTT/)<br/>
-Converts PDF files into PowerPoint presentations, either fully in the browser
-(no upload) or through a Python CLI for batch jobs.<br/>
-<sub>`Python` `JavaScript`</sub>
+**[PDF to PPTX](https://github.com/Bernardo-vignatti/PDF_to_PPTX)** &nbsp;·&nbsp; [Live demo](https://bernardo-vignatti.github.io/PDF_to_PPTX/)<br/>
+Converts PDF files into PowerPoint slides in the browser, with no upload, or in batch
+with a Python CLI.<br/>
+<sub>`JavaScript` `Python`</sub>
 
 </td>
 </tr>
@@ -92,15 +111,6 @@ Converts PDF files into PowerPoint presentations, either fully in the browser
 </p>
 
 **Also working with:** ESP32 / Arduino, WebSocket, REST APIs, SQL, self-hosted Linux servers.
-
----
-
-### GitHub Activity
-
-<div align="center">
-  <img height="160" src="https://github-readme-stats.vercel.app/api?username=Bernardo-vignatti&show_icons=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=58a6ff&text_color=c9d1d9&hide_rank=true&include_all_commits=true" />
-  <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bernardo-vignatti&layout=compact&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9&langs_count=6" />
-</div>
 
 ---
 
