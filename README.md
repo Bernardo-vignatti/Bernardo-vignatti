@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/logo.svg" width="120" alt="Bernardo Vignatti logo" />
+<img src="assets/logo.svg" width="120" alt="Vignatti logo" />
 
 # Bernardo Vignatti
 
