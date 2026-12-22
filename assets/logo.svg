@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Bernardo Vignatti">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d1117"/><stop offset="1" stop-color="#0e2a47"/></linearGradient></defs>
+  <rect width="512" height="512" fill="url(#bg)"/>
+  <path d="M148 112h60v288h-60z" fill="#e6edf3"/>
+  <path d="M208 112h62l90 74-68 70h-84v-50h56l24-20-26-24h-54z" fill="#58a6ff"/>
+  <path d="M208 256h84l92 72-86 72h-90v-50h70l26-22-28-22h-68z" fill="#58a6ff"/>
+</svg>
